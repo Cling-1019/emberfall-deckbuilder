@@ -1,0 +1,14 @@
+[
+  {
+    "name": "1-combat.jpg",
+    "query": "?shot=play"
+  },
+  {
+    "name": "2-reward.jpg",
+    "query": "?shot=reward"
+  },
+  {
+    "name": "3-boss.jpg",
+    "query": "?shot=boss"
+  }
+]
